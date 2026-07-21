@@ -29,6 +29,13 @@ SmartSat: UrbanEye is a geospatial analytics platform designed to identify, eval
 * **Fault-Tolerant Network Logic:** Enforces explicit API timeouts (`timeout=4`) across reverse-geocoding calls to prevent thread blocking during network degradation.
 
 ---
+## 🚀 Execution & Local Setup
+
+To launch the dashboard locally:
+
+```bash
+#Run the Streamlit application
+ python -m streamlit run app.py
 
 ## 🔒 Copyright & Ownership
 
